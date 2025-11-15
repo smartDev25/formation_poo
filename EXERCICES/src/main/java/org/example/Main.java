@@ -76,7 +76,7 @@ public class Main {
         }
 
 
-        //Methode Placerdans
+        //Méthode Placerdans
         void SortirDe(boolean sorti, boolean poupecouranteEstDansP, boolean pOuvert){
 
             if (poupecouranteEstDansP == true && pOuvert == true){
